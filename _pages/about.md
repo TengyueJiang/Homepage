@@ -15,7 +15,7 @@ Hi! I am Tengyue Jiang (Chinese name: 姜腾跃), a undergraduate student at ECU
 - 2026.03: We released [MMaDA-VLA: Large Diffusion Vision-Language-Action Model with Unified Multi-Modal Instruction and Generation](https://arxiv.org/abs/2603.25406)!
 - 2026.06: We released [SA-VLA: State-aware tokenizer for improving Vision-Language-Action Models' performance](https://arxiv.org/abs/2606.30113)!
 - 2026.07: [MMaDA-VLA: Large Diffusion Vision-Language-Action Model with Unified Multi-Modal Instruction and Generation](https://arxiv.org/abs/2603.25406) is accepted to ACM MM 2026!
-- 2026.08: We released [XPolicyLab: A Unified Standard and Open Ecosystem for Robot Policy Evaluation and Deployment](https://arxiv.org/abs/2608.XXXX)! 
+- 2026.08: We released [XPolicyLab: A Unified Standard and Open Ecosystem for Robot Policy Evaluation and Deployment](https://arxiv.org/abs/2608.09892)!
 
 ## Research Experience
 
