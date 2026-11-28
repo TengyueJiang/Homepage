@@ -7,7 +7,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-Hi! I am Tengyue Jiang (Chinese name: 姜腾跃), a undergraduate student at ECUST, RA of Scalelab@SJTU, supervised by Prof. Yao Mu. My research focuses on Embodied AI, including Robotic Foundation Model.
+Hi! I am Tengyue Jiang (Chinese name: 姜腾跃), a undergraduate student at ECUST, RA of Scalelab@SJTU, supervised by Prof. Yao Mu. I will join Fudan University as a Ph.D. student, supervised by [Prof. Li Zhang](https://lzrobots.github.io/). My research focuses on Embodied AI, including Robotic Foundation Model.
 
 ## News
 - 2025.07: I am currently an RA at MiLab@WLU supervised by Prof. Donglin Wang.
