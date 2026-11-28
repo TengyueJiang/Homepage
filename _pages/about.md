@@ -19,11 +19,11 @@ Hi! I am Tengyue Jiang (Chinese name: 姜腾跃), a undergraduate student at ECU
 
 ## Research Experience
 
-2025.07 ![Westlake University](https://en.westlake.edu.cn/images/header_icon_color.png)
+2025.07
 
 MiLab@Westlake University, Research Assistant — supervised by Prof. Donglin Wang.
 
-2025.09 ![Shanghai Jiao Tong University](https://en.sjtu.edu.cn/favicon.ico)
+2025.09
 
 [ScaleLab@SJTU](https://scalelab-sjtu.github.io/), Research Assistant — supervised by Prof. Yao Mu.
 
